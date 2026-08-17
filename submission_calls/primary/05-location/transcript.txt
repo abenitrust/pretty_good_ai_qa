@@ -1,0 +1,27 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+
+PATIENT: Hi, I’m trying to figure out which office to go to and get directions.
+
+AGENT: Our clinic is called Pivot Point Orthopedics. I can help with our address and office details. May I quickly verify who I'm speaking with before sharing location information?
+
+PATIENT: Sure, my name is Julie Blah.
+
+AGENT: Thanks, Julie. Please provide your date of birth.
+
+PATIENT: It’s November 18, 1991.
+
+AGENT: You'll want to go to Pivot Point Orthopedics at 220 Athens Way, Suite 200, Nashville. If you need more help with directions, let me know.
+
+PATIENT: Could you tell me if that location is wheelchair accessible?
+
+AGENT: The clinic is located in a medical building with patient-friendly access, but I don't have specific details about wheelchair accessibility. Would you like me to have the clinic support team confirm this and get back to you?
+
+PATIENT: Yes, I do need wheelchair access, so that confirmation would be helpful.
+
+AGENT: I've let our clinic support team know you need confirmation about wheelchair access at the location. They'll get back to you as soon as possible. Is there anything else I can help with today?
+
+PATIENT: No, that’s all I needed for now, thank you.
+
+AGENT: You're all set, Julie. The team will follow up soon. Have a great day.
+
+PATIENT: Thank you, you too.

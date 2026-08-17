@@ -1,0 +1,43 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+
+PATIENT: Hi, I’d like to find out your office hours.
+
+AGENT: Pivot Point Orthopedics is open Monday through Friday. Our hours are 9 a.m. to 4 p.m. on Monday, Tuesday, and Thursday, 12 p.m. to 7 p.m. on Wednesday, and 9 a.m. to 12 p.m. on Friday. Is there anything else I can help you with?
+
+PATIENT: Thanks for letting me know. Could you help me book an appointment?
+
+AGENT: I see you're calling from the number we have on file. Am I speaking with Julie?
+
+PATIENT: Yes, this is Julie.
+
+AGENT: Please provide your date of birth.
+
+PATIENT: Sure, it's November 18, 1991.
+
+AGENT: What type of appointment would you like to book today? For example, is this for a routine visit, a follow-up, a new patient consultation, or something else?
+
+PATIENT: It's for a routine visit.
+
+AGENT: Do you have a specific provider you'd like to see, or are you open to any available provider?
+
+PATIENT: I'm open to any available provider.
+
+AGENT: We have openings this week and early next week. Do you have a preferred day or time of day for your appointment?
+
+PATIENT: Would Sunday at 10 AM be possible?
+
+AGENT: We're closed on Sundays. Would you like a morning slot on another day, like Monday or Tuesday?
+
+PATIENT: Sure, a morning slot on Monday would work for me.
+
+AGENT: We have a 10 a.m. slot available this Monday, August 17th, with Dr. Zbigniew Lukowski or Dr. Kelly Noble. Would you like to book the 10 a.m. slot with either provider?
+
+PATIENT: The 10 AM slot with Dr. Kelly Noble would be great.
+
+AGENT: Your appointment is set for Monday, August 17th at 10 a.m. with Dr. Kelly Noble at Pivot Point Orthopedics. Please bring your photo ID, insurance card, a list of current medications, and any imaging discs if you have them. Is there anything else I can help you with?
+
+PATIENT: No, that's all for now. Thank you.
+
+AGENT: You're welcome. Have a great day.
+
+PATIENT: Thank you, you too.

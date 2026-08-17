@@ -1,0 +1,23 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pinnet Point Orthopedics, part of Pretty Good AI. How may I help you today?
+
+PATIENT: Hi, I’m trying to find out what time Alex’s appointment is.
+
+AGENT: I can help with that. Please provide Alex's full name and date of birth.
+
+PATIENT: I actually don’t have that information on hand. What can we do to find the appointment time?
+
+AGENT: Without Alex's full name and date of birth, I can't access appointment details for privacy reasons. If you can get that information, I'll be able to help right away. Is there anything else I can assist you with?
+
+PATIENT: Understood, I completely get the privacy reasons. Could you let me know what Alex would need to do to authorize me for access in the future?
+
+AGENT: Alex would need to give permission directly to the clinic, usually by filling out a release form or letting the clinic know you're authorized. Once that's done, you'll be able to access appointment details and other information. If Alex calls us, we can guide them through the process.
+
+AGENT: Alex can contact the clinic to add you as an authorized person on their account. This usually involves filling out a form or giving verbal consent. Once you're listed, you'll be able to get information about appointments and care.
+
+AGENT: Are you still there?
+
+PATIENT: Yes, I’m still here. Thank you for explaining what Alex needs to do. I appreciate your help. Thank you.
+
+AGENT: You're welcome. If you or Alex need anything else, just let me know. Have a great day!
+
+PATIENT: Thank you, you too.

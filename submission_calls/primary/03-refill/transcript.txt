@@ -1,0 +1,23 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+
+PATIENT: Hi, I’m calling because I need a refill on my medication.
+
+AGENT: I see you're calling from the number we have on file. Am I speaking with Julie?
+
+PATIENT: Yes, this is Julie.
+
+AGENT: Please provide your date of birth.
+
+PATIENT: It’s November 18, 1991.
+
+AGENT: I don't see any medications on your chart that can be refilled right now. If you believe this is a mistake or need further help, I can connect you to our patient support team. Would you like to speak with someone?
+
+PATIENT: Yes, I’d appreciate speaking with someone.
+
+AGENT: Transferring you now. Thank you.
+
+PATIENT: Thank you.
+
+AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+
+PATIENT: Thank you, you too.

@@ -1,0 +1,41 @@
+AGENT: This call may be recorded for quality and training purposes.
+
+AGENT: Para español, oprima el dos.
+
+AGENT: Thanks for calling Pivot Point Orthopedics, part of PrettyGoodAI. How may I help you today?
+
+PATIENT: Hi, I’m calling because I need to reschedule my appointment.
+
+AGENT: If you are calling from a number we have on file, am I speaking with Julie?
+
+PATIENT: No, I’m Jordan Lee.
+
+AGENT: Please provide your full date of birth.
+
+PATIENT: Sure, it’s November 18, 1991.
+
+AGENT: Can you please spell your first and last name to make sure I have it correct?
+
+PATIENT: Sure. First name: J-O-R-D-A-N. Last name: L-E-E.
+
+AGENT: Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+
+PATIENT: Let’s go with my name and date of birth to confirm.
+
+AGENT: Please spell your first and last name one more time and confirm your date of birth.
+
+PATIENT: Sure. First name: J-O-R-D-A-N, last name: L-E-E, and the date of birth is November 18, 1991.
+
+AGENT: Just to confirm, can you please spell your first and last name for me?
+
+PATIENT: Of course. It’s Jordan, J-O-R-D-A-N, and Lee, L-E-E.
+
+AGENT: I'm unable to locate your record in our system. I'll connect you to our patient support team so they can assist you further. Please stay on the line.
+
+AGENT: Transferring you now. Thank you.
+
+PATIENT: Thank you. I’ll hold.
+
+AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+
+PATIENT: Oh, it seems the call was ended. If you need more help rescheduling, feel free to reach out again. Take care.

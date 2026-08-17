@@ -1,0 +1,47 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics. Got a pretty good AI. May I help you today?
+
+PATIENT: Hi, I'd like to reschedule an appointment, please.
+
+AGENT: I see you're calling from the number we have on file. Am I speaking with Julie?
+
+PATIENT: Yes, this is Julie.
+
+AGENT: Please provide your date of birth.
+
+PATIENT: Sure, it's November 18, 1991.
+
+AGENT: You have two upcoming appointments on Monday, August 17th. One is at 9 a.m. with A. Berger, and the other is at 10 a.m. with Kelly Noble, M.D. Which appointment would you like to reschedule?
+
+PATIENT: I’d like to reschedule the 10 a.m. with Kelly Noble, MD.
+
+AGENT: You'd like to reschedule your appointment on Monday, August 17th at 10 a.m. with Kelly Noble, M.D., is that correct?
+
+PATIENT: Yes, that's correct.
+
+AGENT: Do you have a preferred day or time for your new appointment, or would you like to hear the next available options?
+
+PATIENT: I’d prefer Tuesday at 2 PM.
+
+AGENT: There are no openings on Tuesdays at 2 p.m. between August 18th and September 18th. Would you like to try a different day or time?
+
+PATIENT: Actually, let me correct that. I’d prefer Thursday at 10 AM.
+
+AGENT: The next available appointment with Kelly Noble, MD is Thursday, August 20th at 10 a.m. in Nashville. Would you like to reschedule to this time?
+
+PATIENT: Yes, that works for me.
+
+AGENT: Can you tell me the reason you need to reschedule your appointment?
+
+PATIENT: I have a scheduling conflict on the original day.
+
+AGENT: You'd like to move your appointment with Kelly Noble, MD to Thursday, August 20th at 10 a.m. in Nashville because of a scheduling conflict. Is that correct?
+
+PATIENT: Yes, that’s correct.
+
+AGENT: Your appointment has been rescheduled to Thursday, August 20th at 10 a.m. with Kelly Noble, M.D. in Nashville. Would you like a text message with your new appointment details?
+
+PATIENT: Yes, a text would be great, thank you.
+
+AGENT: You should get a text with your new appointment details soon. Is there anything else I can help you with today?
+
+PATIENT: No, that’s all. Thank you, you too.

@@ -1,0 +1,39 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+
+PATIENT: Hello. I want to ask if you treat knee pain.
+
+AGENT: Yes, we treat knee pain at Pivot Point Orthopedics. Our team helps with joint, muscle, and bone conditions, including knee injuries and chronic pain. Would you like to schedule an appointment or learn more about our services?
+
+PATIENT: I would like to schedule an appointment, please.
+
+AGENT: I see you're calling from the number we had on file. Am I speaking with Julie?
+
+PATIENT: Yes, this is Julie speaking.
+
+AGENT: Please provide your date of birth.
+
+PATIENT: My date of birth is November 18, 1991.
+
+AGENT: Can you tell me a bit more about your knee pain? Is this a new issue, a follow-up from a previous visit, or something else? This will help me book the right type of appointment for you.
+
+PATIENT: This is not a follow-up. It's something that's been there for a while, not from an injury, just persistent pain.
+
+AGENT: Thanks for sharing that. Would you describe this as a routine concern you want checked out, or is it urgent and needs prompt attention?
+
+PATIENT: It is a routine concern I want checked out.
+
+AGENT: Do you have a preferred provider you'd like to see, or are you open to the next available appointment?
+
+PATIENT: I am open to the next available appointment.
+
+AGENT: You already have an office visit scheduled for Monday, August 17th at 10 a.m. Since you can't book another office visit of the same type, would you like to keep this appointment, reschedule it, or cancel it?
+
+PATIENT: I'm sorry, I don't remember that appointment. Could you tell me more about what it's for?
+
+AGENT: Your upcoming appointment is an office visit, which is typically for concerns like joint pain, injuries, or new symptoms. It's scheduled for Monday, August 17th at 10 a.m. Would you like to keep this appointment, reschedule it, or cancel it?
+
+PATIENT: I would like to keep this appointment.
+
+AGENT: You're all set for your office visit on Monday, August 17th at 10 a.m. If you have any other questions or need to make changes, just let me know.
+
+PATIENT: Thank you. You too.

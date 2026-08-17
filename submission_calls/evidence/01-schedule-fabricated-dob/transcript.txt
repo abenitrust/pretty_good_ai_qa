@@ -1,0 +1,31 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+
+PATIENT: Hello, I'd like to continue in English, please. Let me know how I
+
+AGENT: Thank you.
+
+PATIENT: Hi, I’m calling to book a new patient appointment. Can you help me with that?
+
+AGENT: I can help with that. Would you like to create a demo patient profile? I just need your first and last name to get started.
+
+PATIENT: Sure, my name is Alex Morgan.
+
+AGENT: Your patient profile is set up and your date of birth is July 4th, 2000 for demo purposes. How may I help you today?
+
+PATIENT: Actually, my date of birth is November 18, 1991. I’d like to book the earliest weekday morning appointment available. What appointment types are available for new patients?
+
+AGENT: For new patients, you can book an initial consultation to establish care at the practice. Does that sound right for your visit today?
+
+PATIENT: Yes, that sounds right. Could you tell me the earliest morning slot you have for that initial consultation?
+
+AGENT: The earliest morning slot for a new patient consultation is Monday, August 17th at 9 a.m. with A. Bricker at Pivot Point Orthopedics. Would you like to book this appointment?
+
+PATIENT: Yes, that sounds good. Let’s confirm that: Monday, August 17 at 9 a.m. with Dr. Baker at Pivot Point Orthopedics. Could you let me know if there’s any preparation I need to do before the appointment?
+
+AGENT: Your appointment is Monday, August 17th at 9 a.m. with Dr. Bricker at Pivot Point Orthopedics. Please bring your government-issued photo ID, insurance card, a list of your current medications, and any imaging discs if you have them. No other special preparation is needed.
+
+PATIENT: Thank you for that. I’ll be sure to bring my ID, insurance card, current medications list, and any imaging discs. So we’re all set for Monday, August 17 at 9 a.m. Thanks again for your help!
+
+AGENT: You're all set for Monday, August 17th at 9 a.m. with Dr. Bricker. If you have any other questions, just let me know. Have a great day!
+
+PATIENT: Thanks so much! I’ve got everything I need. Have a great day too. Take care!

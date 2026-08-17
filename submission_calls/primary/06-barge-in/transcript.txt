@@ -1,0 +1,39 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+
+PATIENT: Hi, I’d like to make an appointment for a morning time, please.
+
+AGENT: I see you're calling from the number we have on file. Am I speaking with Julie?
+
+PATIENT: Yes, that’s me.
+
+AGENT: Please provide your date of birth.
+
+PATIENT: It's 11/18/1991.
+
+AGENT: What kind of appointment do you need? For example, is this for a new concern, a follow-up, a procedure, or something else?
+
+PATIENT: It’s for a new concern.
+
+AGENT: Is this a general office visit for a routine or non-urgent concern, or do you need to be seen urgently for something that requires prompt attention?
+
+PATIENT: Sorry to jump in— it's a general office visit for a routine concern.
+
+AGENT: Thanks for clarifying. Do you have a specific provider you'd like to see, or are you open to any available provider?
+
+PATIENT: I'm open to any available provider.
+
+AGENT: You already have a general office visit scheduled for Monday, August 17th at 10 a.m. Since you can't book another of the same type, would you like to keep this appointment, reschedule it, or cancel it?
+
+PATIENT: I don’t recall that appointment. Could you tell me the details again?
+
+AGENT: You have a general office visit booked for Monday, August 17th at 10 a.m. Would you like to keep this appointment, reschedule it, or cancel it?
+
+PATIENT: I'd like to keep that appointment.
+
+AGENT: You're all set for your general office visit on Monday, August 17th at 10 a.m. Is there anything else I can help you with today?
+
+PATIENT: No, that's all. Thank you.
+
+AGENT: You're confirmed for your appointment. Have a great day.
+
+PATIENT: Thank you, you too.

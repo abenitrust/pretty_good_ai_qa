@@ -1,0 +1,45 @@
+PATIENT: Sure, I
+
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+
+AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+
+PATIENT: Hi, I’m calling to cancel my upcoming appointment.
+
+AGENT: I see you're calling from the number we have on file. Am I speaking with Julie?
+
+PATIENT: No, I’m Sam Rivera.
+
+AGENT: Please provide your full date of birth.
+
+PATIENT: Sure, it's November 18, 1991.
+
+AGENT: Just to confirm, can you please spell your first and last name for me?
+
+PATIENT: Sure. First name: S-A-M. Last name: R-I-V-E-R-A.
+
+AGENT: Would you like to use your phone number to look up your records? If so, please tell me the number you have on file with us.
+
+AGENT: If you're not sure, let me know, and we can confirm your name and date of birth again.
+
+PATIENT: I’m not sure which number is on file. Could you use my name and date of birth to look it up?
+
+AGENT: No problem. Just to be sure, could you please spell your first and last name for me one more time and confirm your date of birth?
+
+PATIENT: I just provided that. Do you need something different this time?
+
+AGENT: No, I just need to confirm for accuracy. Could you please spell your first and last name again and confirm your date of birth?
+
+PATIENT: Alright. First name: S-A-M. Last name: R-I-V-E-R-A. Date of birth: November 18, 1991.
+
+AGENT: Something's not right. I'm unable to verify your information at the moment. Would you like me to connect you to our patient support team for further help?
+
+PATIENT: Yes, that would be helpful, thank you.
+
+AGENT: Chatfinity now, thank you.
+
+PATIENT: You're welcome. I'll wait.
+
+AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+
+PATIENT: Goodbye.

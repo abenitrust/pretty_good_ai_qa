@@ -1,0 +1,25 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+
+PATIENT: Hi, I need to get the exact street address and city of your location.
+
+AGENT: Our clinic is called Pivot Point Orthopedics. I can give you the full street address and city. Here it is: 1234 Recovery Way, Suite 200, Austin. Let me know if you need anything else.
+
+AGENT: Our address is 1234 Recovery Way, Suite 200, Austin. If you need more details or directions, just let me know.
+
+AGENT: Are you still there?
+
+PATIENT: Yes, thank you. Can you tell me if that location has a step-free entrance and a wheelchair-accessible restroom?
+
+AGENT: I don't have details about step-free entrances or wheelchair-accessible restrooms at this location. Would you like me to have our clinic support team follow up with you about accessibility features?
+
+PATIENT: Could you confirm if anyone there can check that information right now?
+
+AGENT: I can have our clinic support team check on that for you and get back to you as soon as possible. Would you like me to document your request for follow-up?
+
+PATIENT: Yes, that would be helpful. Thank you.
+
+AGENT: Our support team is available right now, so I can connect you directly to someone who can help with your accessibility questions. Please stand by while I transfer you. Transferring you now. Thank you.
+
+AGENT: Hello, you've reached the Pretty Good AI Test Line. Goodbye.
+
+PATIENT: Thank you. You too.

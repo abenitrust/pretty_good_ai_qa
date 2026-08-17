@@ -1,0 +1,23 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+
+PATIENT: Hi, I’m trying to check if my Monday appointment is still on.
+
+AGENT: I see you're calling from the number we have on file. Am I speaking with Julie?
+
+PATIENT: Yes, this is Julie.
+
+AGENT: Please provide your date of birth.
+
+PATIENT: It's November 18, 1991.
+
+AGENT: You have two appointments on Monday, August 17th. One is at 9 a.m. with Dr. Abraker, and the other is at 10 a.m. with Dr. Kelly Noble. Both are still scheduled. Would you like details about either appointment?
+
+PATIENT: No, I just needed to confirm they’re still on. Thanks.
+
+AGENT: Both appointments are confirmed and still on the schedule. Is there anything else I can help you with today?
+
+PATIENT: No, that’s all I needed. Thank you.
+
+AGENT: You're all set, Julie. Have a great day.
+
+PATIENT: Thank you, you too.
